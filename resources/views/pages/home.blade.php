@@ -1,10 +1,10 @@
-﻿<x-app-layout :title="'Beranda - Portal Pusat Karier & Alumni'">
+<x-app-layout :title="'Beranda - Portal Pusat Karier & Alumni'">
     <section class="bg-light-primary text-light-on-primary py-gutter-xl lg:py-section">
         <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg lg:gap-gutter-xl items-center">
-            <div class="lg:col-span-7 flex flex-col gap-gutter-md lg:gap-gutter-lg">
-                <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container">
-                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">verified</span>
-                    <span class="text-label-sm lg:text-label-md">Portal Resmi Mahasiswa, Alumni &amp; Mitra Industri</span>
+            <div class="lg:col-span-7 flex flex-col gap-gutter-md lg:gap-gutter-lg min-w-0">
+                <div class="inline-flex items-center gap-gutter-sm self-start max-w-full px-gutter-md py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container">
+                    <span class="material-symbols-outlined text-[16px] shrink-0" aria-hidden="true">verified</span>
+                    <span class="text-label-sm lg:text-label-md min-w-0 leading-5">Portal Resmi Mahasiswa, Alumni &amp; Mitra Industri</span>
                 </div>
                 <h1 class="text-display-lg-mobile lg:text-display-lg text-balance">
                     Jembatani Langkah Awal Menuju Karier Profesional Anda
@@ -13,11 +13,11 @@
                     Temukan lowongan kerja terkurasi dari ratusan mitra industri, perluas jejaring melalui direktori alumni, dan ikuti program persiapan karier kampus.
                 </p>
                 <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm lg:gap-gutter-md pt-gutter-xs">
-                    <a href="#lowongan-terbaru" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-light-secondary text-light-on-secondary hover:opacity-90 transition-opacity duration-150">
+                    <a href="{{ route('jobs.index') }}" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-light-secondary text-light-on-secondary hover:opacity-90 transition-opacity duration-150">
                         <span class="text-label-lg">Lihat Lowongan</span>
                         <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
                     </a>
-                    <a href="#" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-light-on-primary-container text-light-on-primary hover:bg-light-primary-container transition-colors duration-150">
+                    <a href="{{ route('alumni.index') }}" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded border border-light-on-primary-container text-light-on-primary hover:bg-light-primary-container transition-colors duration-150">
                         <span class="text-label-lg">Jelajahi Alumni</span>
                     </a>
                 </div>
@@ -55,7 +55,7 @@
                     <h2 class="text-headline-sm lg:text-headline-lg text-light-primary">Lowongan Terbaru</h2>
                     <p class="text-body-md text-light-on-surface-variant">Peluang karier terpilih dari mitra perusahaan nasional dan multinasional.</p>
                 </div>
-                <a href="#" class="inline-flex items-center gap-gutter-xs text-label-lg text-light-primary hover:underline w-fit">
+                <a href="{{ route('jobs.index') }}" class="inline-flex items-center gap-gutter-xs text-label-lg text-light-primary hover:underline w-fit">
                     <span>Lihat Semua Lowongan</span>
                     <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
                 </a>
@@ -77,11 +77,11 @@
                                 <span class="text-body-md">{{ $job->location }}</span>
                             </div>
                         </div>
-                        <div class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+                        <div class="pt-gutter-sm border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-xs sm:gap-gutter-md">
                             <span class="text-label-md text-light-on-surface-variant tabular-nums">
                                 Batas: {{ $job->deadline ? $job->deadline->translatedFormat('d M Y') : '-' }}
                             </span>
-                            <a href="#" class="text-label-lg text-light-primary hover:underline">Detail</a>
+                            <a href="{{ route('jobs.show', $job) }}" class="text-label-lg text-light-primary hover:underline w-fit">Detail</a>
                         </div>
                     </article>
                 @empty
@@ -202,3 +202,4 @@
         </div>
     </section>
 </x-app-layout>
+
