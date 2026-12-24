@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin (Mobile) — Portal Pusat Karier dan Alumni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header & Menu Admin Mobile -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary">
+      <div class="px-gutter-md h-14 flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md">Admin Portal</span>
+        <a href="../login-admin-mobile/LoginAdminMobile.html" class="font-label text-label-md text-light-on-primary-container">Keluar</a>
+      </div>
+      <nav aria-label="Menu admin mobile" class="px-gutter-md py-2 bg-light-primary-container flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../dashboard-admin-mobile/DashboardAdminMobile.html" class="font-label text-label-md text-light-on-primary border-b-2 border-accent pb-1 shrink-0">Dashboard</a>
+        <a href="../kelola-lowongan-mobile/KelolaLowonganMobile.html" class="font-label text-label-md text-light-on-primary-container pb-1 shrink-0">Kelola Lowongan</a>
+        <a href="../kelola-alumni-mobile/KelolaAlumniMobile.html" class="font-label text-label-md text-light-on-primary-container pb-1 shrink-0">Kelola Alumni</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+      <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Dashboard Admin</h1>
+
+      <!-- Metrik -->
+      <div class="flex flex-col gap-gutter-sm">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+          <div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Lowongan Aktif</p>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">24</p>
+          </div>
+          <a href="../kelola-lowongan-mobile/KelolaLowonganMobile.html" class="font-label text-label-md text-light-primary">Kelola →</a>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+          <div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Alumni</p>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">1.482</p>
+          </div>
+          <a href="../kelola-alumni-mobile/KelolaAlumniMobile.html" class="font-label text-label-md text-light-primary">Kelola →</a>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+          <div>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Berita &amp; Pengumuman</p>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">18</p>
+          </div>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Bulan ini: 3</span>
+        </article>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>

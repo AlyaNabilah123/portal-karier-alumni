@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Admin — Portal Pusat Karier dan Alumni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex">
+
+    <!-- Menu Samping Admin -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-primary text-light-on-primary flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Admin Portal</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Pusat Karier &amp; Alumni</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu samping admin" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard-admin-desktop/DashboardAdminDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="../kelola-lowongan-desktop/KelolaLowonganDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
+            <span data-design-text-token="label-lg">Kelola Lowongan</span>
+          </a>
+          <a href="../kelola-alumni-desktop/KelolaAlumniDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Kelola Alumni</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-primary-container">
+        <a href="../login-admin-desktop/LoginAdminDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+      <header class="flex items-center justify-between gap-gutter-md">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Dashboard Admin</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ringkasan data lowongan aktif, direktori alumni, dan publikasi berita kampus.</p>
+        </div>
+        <a href="../beranda-desktop/BerandaDesktop.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+          <span data-design-text-token="label-md">Lihat Situs Publik</span>
+        </a>
+      </header>
+
+      <!-- Kartu Metrik Utama -->
+      <section class="grid grid-cols-3 gap-gutter-lg items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Lowongan Aktif</span>
+            <span class="w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
+            </span>
+          </div>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-primary tabular-nums">24</p>
+          <a href="../kelola-lowongan-desktop/KelolaLowonganDesktop.html" class="font-label text-label-md text-light-primary hover:underline">Kelola lowongan →</a>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Total Alumni Terdata</span>
+            <span class="w-10 h-10 rounded bg-light-surface-container-low text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
+            </span>
+          </div>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-primary tabular-nums">1.482</p>
+          <a href="../kelola-alumni-desktop/KelolaAlumniDesktop.html" class="font-label text-label-md text-light-primary hover:underline">Kelola alumni →</a>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Berita &amp; Pengumuman</span>
+            <span class="w-10 h-10 rounded bg-light-surface-container-low text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">newspaper</span>
+            </span>
+          </div>
+          <p data-design-text-token="display-lg" class="font-display text-display-lg text-light-primary tabular-nums">18</p>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">3 diterbitkan bulan ini</span>
+        </article>
+      </section>
+
+      <!-- Ringkasan Aktivitas Terbaru -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Pembaruan Terbaru</h2>
+        <div class="divide-y divide-light-outline-variant">
+          <div class="py-3 flex items-center justify-between gap-gutter-md">
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Lowongan baru ditambahkan: Analis Data Junior (PT Bank Artha Nusantara Tbk)</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Oleh Admin Pusat Karier</p>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">18 Des 2026</span>
+          </div>
+          <div class="py-3 flex items-center justify-between gap-gutter-md">
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Profil alumni Nadia Putri, S.Ds. diperbarui dan ditampilkan di direktori</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Oleh Admin Pusat Karier</p>
+            </div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">15 Des 2026</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Lowongan (Mobile) — Portal Pusat Karier dan Alumni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header Mobile -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+        <a href="../beranda-mobile/BerandaMobile.html" class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Pusat Karier &amp; Alumni</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Univ. Nusantara Jaya</span>
+          </div>
+        </a>
+        <a href="../login-admin-mobile/LoginAdminMobile.html" aria-label="Login Admin" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">admin_panel_settings</span>
+        </a>
+      </div>
+      <nav aria-label="Navigasi mobile" class="px-gutter-md py-2 bg-light-surface border-t border-light-outline-variant flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../beranda-mobile/BerandaMobile.html" class="font-label text-label-md text-light-on-surface-variant pb-1 shrink-0">Beranda</a>
+        <a href="../daftar-lowongan-mobile/DaftarLowonganMobile.html" class="font-label text-label-md text-light-primary border-b-2 border-accent pb-1 shrink-0">Lowongan</a>
+        <a href="../direktori-alumni-mobile/DirektoriAlumniMobile.html" class="font-label text-label-md text-light-on-surface-variant pb-1 shrink-0">Direktori Alumni</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Daftar Lowongan</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Cari posisi atau perusahaan yang sesuai dengan minat Anda.</p>
+      </div>
+
+      <!-- Pencarian & Filter -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Cari Posisi / Perusahaan</span>
+          <div class="relative flex items-center">
+            <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg">search</span>
+            <input type="search" placeholder="Cari posisi atau perusahaan..." class="w-full rounded border border-light-outline-variant pl-10 pr-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </div>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Jenis Pekerjaan</span>
+          <select class="w-full rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option>Semua Jenis</option>
+            <option>Penuh Waktu</option>
+            <option>Magang</option>
+            <option>Paruh Waktu</option>
+            <option>Kontrak</option>
+          </select>
+        </label>
+        <button
+          type="button"
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change"
+        >
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Cari</span>
+        </button>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums pt-gutter-xs">
+          Menampilkan 6 lowongan aktif
+        </p>
+      </section>
+
+      <!-- Daftar Kartu Lowongan -->
+      <section class="flex flex-col gap-gutter-md">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="self-start px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Penuh Waktu</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Analis Data Junior</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Bank Artha Nusantara Tbk</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Jakarta Selatan</p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Batas: 26 Feb 2027</span>
+            <a href="../detail-lowongan-mobile/DetailLowonganMobile.html" class="font-label text-label-md text-light-primary">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="self-start px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Penuh Waktu</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Software Engineer (Backend)</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Sinar Aplikasi Mandiri</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Jakarta Selatan</p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Batas: 02 Apr 2027</span>
+            <a href="../detail-lowongan-mobile/DetailLowonganMobile.html" class="font-label text-label-md text-light-primary">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="self-start px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Penuh Waktu</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Management Trainee — Operasional</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Karya Otomotif Sejahtera</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Jakarta Utara</p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Batas: 19 Mar 2027</span>
+            <a href="../detail-lowongan-mobile/DetailLowonganMobile.html" class="font-label text-label-md text-light-primary">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="self-start px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">Magang</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Magang Desain Produk UI/UX</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Niaga Kreasi Digital</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Bandung (Hibrida)</p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Batas: 12 Mar 2027</span>
+            <a href="../detail-lowongan-mobile/DetailLowonganMobile.html" class="font-label text-label-md text-light-primary">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="self-start px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Penuh Waktu</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Staf Akuntansi &amp; Pajak</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">KAP Prasetyo, Hartono &amp; Rekan</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Surabaya</p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Batas: 16 Apr 2027</span>
+            <a href="../detail-lowongan-mobile/DetailLowonganMobile.html" class="font-label text-label-md text-light-primary">Lihat Detail</a>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <span class="self-start px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">Paruh Waktu</span>
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Asisten Peneliti Kebijakan Publik</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Lembaga Riset Ekonomi Nusantara</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Yogyakarta</p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Batas: 26 Mar 2027</span>
+            <a href="../detail-lowongan-mobile/DetailLowonganMobile.html" class="font-label text-label-md text-light-primary">Lihat Detail</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Footer Mobile -->
+    <footer class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+      <p data-design-text-token="title-md" class="font-title text-title-md">Pusat Karier &amp; Alumni</p>
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">© 2026 Universitas Nusantara Jaya</p>
+    </footer>
+
+  </div>
+</body>
+</html>

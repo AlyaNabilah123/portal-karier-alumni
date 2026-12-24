@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Lowongan — Portal Pusat Karier dan Alumni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navigasi Utama -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Pusat Karier &amp; Alumni</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Universitas Nusantara Jaya</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-xl">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Beranda</span>
+          </a>
+          <a href="../daftar-lowongan-desktop/DaftarLowonganDesktop.html" class="font-label text-label-lg text-light-primary border-b-2 border-accent py-1">
+            <span data-design-text-token="label-lg">Lowongan</span>
+          </a>
+          <a href="../direktori-alumni-desktop/DirektoriAlumniDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Direktori Alumni</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a
+            href="../login-admin-desktop/LoginAdminDesktop.html"
+            data-component-id="button-tertiary"
+            data-component-type="button"
+            data-component-variant="tertiary"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section">
+      <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Tautan Kembali -->
+        <div>
+          <a href="../daftar-lowongan-desktop/DaftarLowonganDesktop.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Kembali ke Daftar Lowongan</span>
+          </a>
+        </div>
+
+        <!-- Ringkasan Lowongan -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex items-start justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Penuh Waktu</span>
+            </span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Analis Data Junior</h1>
+            <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">PT Bank Artha Nusantara Tbk</p>
+            <div class="flex items-center gap-gutter-lg pt-gutter-xs text-light-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Jakarta Selatan</span>
+              </span>
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_today</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md tabular-nums">Batas Lamaran: 26 Feb 2027</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="flex flex-col items-end gap-gutter-xs shrink-0">
+            <a
+              href="https://karir.arthanusantara.co.id"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-component-id="button-secondary"
+              data-component-type="button"
+              data-component-variant="secondary"
+              class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-secondary text-light-on-secondary hover:opacity-90 transition-opacity duration-state-change"
+            >
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Lamar</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+            </a>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Membuka situs rekrutmen perusahaan</span>
+          </div>
+        </section>
+
+        <!-- Deskripsi Lowongan -->
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Deskripsi Pekerjaan</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface max-w-prose text-pretty">
+              Sebagai Analis Data Junior di Direktorat Strategi Digital PT Bank Artha Nusantara Tbk, Anda akan bergabung dengan tim analitik untuk mengolah data transaksi, menyusun dasbor pemantauan kinerja produk perbankan, serta memberikan rekomendasi berbasis data guna meningkatkan pengalaman nasabah.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Tanggung Jawab Utama</h2>
+            <ul class="list-disc pl-6 flex flex-col gap-gutter-xs text-light-on-surface font-body text-body-md">
+              <li>Mengumpulkan, membersihkan, dan memvalidasi data dari berbagai sumber internal secara berkala.</li>
+              <li>Membuat visualisasi data dan laporan mingguan menggunakan SQL, Python, atau perangkat BI.</li>
+              <li>Berkolaborasi dengan tim produk dan risiko untuk mengevaluasi efektivitas kampanye digital.</li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Kualifikasi</h2>
+            <ul class="list-disc pl-6 flex flex-col gap-gutter-xs text-light-on-surface font-body text-body-md">
+              <li>Lulusan S1 Teknik Informatika, Sistem Informasi, Statistika, Matematika, atau Manajemen dengan IPK minimal 3,00.</li>
+              <li>Menguasai dasar query SQL dan pengolahan data menggunakan spreadsheet atau Python.</li>
+              <li>Memiliki kemampuan komunikasi yang baik dan mampu bekerja dalam tim lintas fungsi.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-gutter-xl border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <p data-design-text-token="title-lg" class="font-title text-title-lg">Pusat Karier &amp; Alumni</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+            Gedung Rektorat Lantai 2, Jl. Pendidikan Raya No. 45, Kota Nusantara 12345.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+            Jam Layanan: Senin – Jumat, 08.00 – 16.00 WIB
+          </p>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <p data-design-text-token="title-md" class="font-title text-title-md">Tautan Cepat</p>
+          <a href="../daftar-lowongan-desktop/DaftarLowonganDesktop.html" class="font-body text-body-md text-light-on-primary-container hover:underline">Daftar Lowongan Kerja</a>
+          <a href="../direktori-alumni-desktop/DirektoriAlumniDesktop.html" class="font-body text-body-md text-light-on-primary-container hover:underline">Direktori Alumni</a>
+          <a href="../login-admin-desktop/LoginAdminDesktop.html" class="font-body text-body-md text-light-on-primary-container hover:underline">Portal Admin</a>
+        </div>
+        <div class="col-span-3 flex flex-col justify-end">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">
+            © 2026 Universitas Nusantara Jaya. Seluruh hak cipta dilindungi.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

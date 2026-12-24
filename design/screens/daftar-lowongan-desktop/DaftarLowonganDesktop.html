@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Lowongan — Portal Pusat Karier dan Alumni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navigasi Utama -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">Pusat Karier &amp; Alumni</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Universitas Nusantara Jaya</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-xl">
+          <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Beranda</span>
+          </a>
+          <a href="../daftar-lowongan-desktop/DaftarLowonganDesktop.html" class="font-label text-label-lg text-light-primary border-b-2 border-accent py-1">
+            <span data-design-text-token="label-lg">Lowongan</span>
+          </a>
+          <a href="../direktori-alumni-desktop/DirektoriAlumniDesktop.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Direktori Alumni</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a
+            href="../login-admin-desktop/LoginAdminDesktop.html"
+            data-component-id="button-tertiary"
+            data-component-type="button"
+            data-component-variant="tertiary"
+            class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Login Admin</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-section">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <!-- Header Halaman -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Daftar Lowongan Kerja</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">
+            Cari posisi pekerjaan atau magang sesuai minat dan bidang studi Anda.
+          </p>
+        </div>
+
+        <!-- Bar Pencarian & Filter -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-12 gap-gutter-md items-end">
+            <div class="col-span-6">
+              <!-- COMPONENT: input-field-icon -->
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Cari Posisi atau Perusahaan</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg">search</span>
+                  <input
+                    type="search"
+                    placeholder="Contoh: Analis Data, Bank Artha Nusantara, Software Engineer..."
+                    class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                  >
+                </div>
+              </label>
+            </div>
+            <div class="col-span-4">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Filter Jenis Pekerjaan</span>
+                <select class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="semua">Semua Jenis Pekerjaan</option>
+                  <option value="penuh-waktu">Penuh Waktu</option>
+                  <option value="magang">Magang</option>
+                  <option value="paruh-waktu">Paruh Waktu</option>
+                  <option value="kontrak">Kontrak</option>
+                </select>
+              </label>
+            </div>
+            <div class="col-span-2">
+              <button
+                type="button"
+                data-component-id="button-primary"
+                data-component-type="button"
+                data-component-variant="primary"
+                class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change"
+              >
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Cari</span>
+              </button>
+            </div>
+          </div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">
+            Menampilkan 6 lowongan aktif
+          </p>
+        </section>
+
+        <!-- Grid Kartu Lowongan -->
+        <section class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Kartu 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Penuh Waktu</span>
+              </span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Analis Data Junior</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Bank Artha Nusantara Tbk</p>
+              </header>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Jakarta Selatan</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Batas: 26 Feb 2027</span>
+              <a href="../detail-lowongan-desktop/DetailLowonganDesktop.html" class="font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Penuh Waktu</span>
+              </span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Software Engineer (Backend)</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Sinar Aplikasi Mandiri</p>
+              </header>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Jakarta Selatan</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Batas: 02 Apr 2027</span>
+              <a href="../detail-lowongan-desktop/DetailLowonganDesktop.html" class="font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Penuh Waktu</span>
+              </span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Management Trainee — Operasional</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Karya Otomotif Sejahtera</p>
+              </header>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Jakarta Utara</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Batas: 19 Mar 2027</span>
+              <a href="../detail-lowongan-desktop/DetailLowonganDesktop.html" class="font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Kartu 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Magang</span>
+              </span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Magang Desain Produk UI/UX</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Niaga Kreasi Digital</p>
+              </header>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Bandung (Hibrida)</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Batas: 12 Mar 2027</span>
+              <a href="../detail-lowongan-desktop/DetailLowonganDesktop.html" class="font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Kartu 5 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Penuh Waktu</span>
+              </span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Staf Akuntansi &amp; Pajak</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">KAP Prasetyo, Hartono &amp; Rekan</p>
+              </header>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Surabaya</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Batas: 16 Apr 2027</span>
+              <a href="../detail-lowongan-desktop/DetailLowonganDesktop.html" class="font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Kartu 6 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="self-start inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Paruh Waktu</span>
+              </span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Asisten Peneliti Kebijakan Publik</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Lembaga Riset Ekonomi Nusantara</p>
+              </header>
+              <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">Yogyakarta</span>
+              </div>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Batas: 26 Mar 2027</span>
+              <a href="../detail-lowongan-desktop/DetailLowonganDesktop.html" class="font-label text-label-lg text-light-primary hover:underline">
+                <span data-design-text-token="label-lg">Lihat Detail</span>
+              </a>
+            </footer>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary py-gutter-xl border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <p data-design-text-token="title-lg" class="font-title text-title-lg">Pusat Karier &amp; Alumni</p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+            Gedung Rektorat Lantai 2, Jl. Pendidikan Raya No. 45, Kota Nusantara 12345.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+            Jam Layanan: Senin – Jumat, 08.00 – 16.00 WIB
+          </p>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-sm">
+          <p data-design-text-token="title-md" class="font-title text-title-md">Tautan Cepat</p>
+          <a href="../daftar-lowongan-desktop/DaftarLowonganDesktop.html" class="font-body text-body-md text-light-on-primary-container hover:underline">Daftar Lowongan Kerja</a>
+          <a href="../direktori-alumni-desktop/DirektoriAlumniDesktop.html" class="font-body text-body-md text-light-on-primary-container hover:underline">Direktori Alumni</a>
+          <a href="../login-admin-desktop/LoginAdminDesktop.html" class="font-body text-body-md text-light-on-primary-container hover:underline">Portal Admin</a>
+        </div>
+        <div class="col-span-3 flex flex-col justify-end">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">
+            © 2026 Universitas Nusantara Jaya. Seluruh hak cipta dilindungi.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>

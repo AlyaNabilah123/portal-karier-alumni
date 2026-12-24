@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Alumni (Mobile) — Admin Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary">
+      <div class="px-gutter-md h-14 flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md">Admin Portal</span>
+        <a href="../login-admin-mobile/LoginAdminMobile.html" class="font-label text-label-md text-light-on-primary-container">Keluar</a>
+      </div>
+      <nav aria-label="Menu admin mobile" class="px-gutter-md py-2 bg-light-primary-container flex items-center gap-gutter-md overflow-x-auto">
+        <a href="../dashboard-admin-mobile/DashboardAdminMobile.html" class="font-label text-label-md text-light-on-primary-container pb-1 shrink-0">Dashboard</a>
+        <a href="../kelola-lowongan-mobile/KelolaLowonganMobile.html" class="font-label text-label-md text-light-on-primary-container pb-1 shrink-0">Kelola Lowongan</a>
+        <a href="../kelola-alumni-mobile/KelolaAlumniMobile.html" class="font-label text-label-md text-light-on-primary border-b-2 border-accent pb-1 shrink-0">Kelola Alumni</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Kelola Alumni</h1>
+        <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-light-secondary text-light-on-secondary font-label text-label-md">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-md">Tambah</span>
+        </button>
+      </div>
+
+      <!-- Tabel Alumni Scrollable Horizontal (Tanpa Email/Telepon) -->
+      <section class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md">
+        <table class="w-full text-left border-collapse min-w-max">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th scope="col" class="px-gutter-sm py-2.5 font-label text-label-md text-light-on-surface-variant">Nama</th>
+              <th scope="col" class="px-gutter-sm py-2.5 font-label text-label-md text-light-on-surface-variant">Status</th>
+              <th scope="col" class="px-gutter-sm py-2.5 font-label text-label-md text-light-on-surface-variant text-right">Aksi</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            <tr>
+              <td class="px-gutter-sm py-3 font-body text-body-md font-medium">Bima Pratama, S.Kom.</td>
+              <td class="px-gutter-sm py-3"><span class="px-2 py-0.5 rounded-full bg-light-surface-container-low text-success border border-light-outline-variant font-label text-label-sm">Tampil</span></td>
+              <td class="px-gutter-sm py-3 text-right">
+                <div class="inline-flex gap-gutter-xs">
+                  <button type="button" class="px-2 py-1 rounded border border-light-outline-variant font-label text-label-sm text-light-primary">Ubah</button>
+                  <button type="button" class="px-2 py-1 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td class="px-gutter-sm py-3 font-body text-body-md font-medium">Rizal Mahendra, S.T.</td>
+              <td class="px-gutter-sm py-3"><span class="px-2 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant border border-light-outline-variant font-label text-label-sm">Sembunyi</span></td>
+              <td class="px-gutter-sm py-3 text-right">
+                <div class="inline-flex gap-gutter-xs">
+                  <button type="button" class="px-2 py-1 rounded border border-light-outline-variant font-label text-label-sm text-light-primary">Ubah</button>
+                  <button type="button" class="px-2 py-1 rounded bg-light-error-container text-light-on-error-container font-label text-label-sm">Hapus</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Formulir Alumni Mobile -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Formulir Alumni</h2>
+        <form class="flex flex-col gap-gutter-sm">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Nama Lengkap</span>
+            <input type="text" placeholder="Contoh: Nadia Putri, S.Ds." class="rounded border border-light-outline-variant px-gutter-sm py-2 text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Program Studi</span>
+            <select class="rounded border border-light-outline-variant px-gutter-sm py-2 text-body-md">
+              <option>Teknik Informatika</option>
+              <option>Manajemen Keuangan</option>
+              <option>Teknik Sipil</option>
+              <option>Desain Komunikasi Visual</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Tahun Lulus</span>
+            <input type="number" placeholder="2023" class="rounded border border-light-outline-variant px-gutter-sm py-2 text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Visibilitas Profil</span>
+            <select class="rounded border border-light-outline-variant px-gutter-sm py-2 text-body-md">
+              <option value="tampil">Tampilkan Profil</option>
+              <option value="sembunyi">Sembunyikan Profil</option>
+            </select>
+          </label>
+          <button type="submit" class="mt-gutter-xs w-full py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Simpan Data Alumni</button>
+        </form>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

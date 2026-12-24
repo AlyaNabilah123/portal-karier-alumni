@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Lowongan — Admin Portal Pusat Karier dan Alumni</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="../../tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex">
+
+    <!-- Menu Samping Admin -->
+    <aside class="w-64 shrink-0 min-h-screen bg-light-primary text-light-on-primary flex flex-col justify-between p-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-9 h-9 rounded bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md">Admin Portal</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Pusat Karier &amp; Alumni</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu samping admin" class="flex flex-col gap-gutter-xs">
+          <a href="../dashboard-admin-desktop/DashboardAdminDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="../kelola-lowongan-desktop/KelolaLowonganDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-primary-container text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
+            <span data-design-text-token="label-lg">Kelola Lowongan</span>
+          </a>
+          <a href="../kelola-alumni-desktop/KelolaAlumniDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
+            <span data-design-text-token="label-lg">Kelola Alumni</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-md border-t border-light-primary-container">
+        <a href="../login-admin-desktop/LoginAdminDesktop.html" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary transition-colors duration-state-change font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Keluar</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl">
+      <header class="flex items-center justify-between gap-gutter-md">
+        <div>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Kelola Lowongan</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Tambah, ubah, dan hapus data lowongan kerja yang tampil pada portal publik.</p>
+        </div>
+        <button
+          type="button"
+          data-component-id="button-with-icon"
+          data-component-type="button"
+          data-component-variant="with-icon"
+          class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-light-secondary text-light-on-secondary hover:opacity-90 transition-opacity duration-state-change"
+        >
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Tambah Lowongan</span>
+        </button>
+      </header>
+
+      <!-- Tabel Data Lowongan -->
+      <section data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md">
+        <table class="w-full text-left border-collapse">
+          <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+            <tr>
+              <th scope="col" class="px-gutter-md py-3"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Posisi</span></th>
+              <th scope="col" class="px-gutter-md py-3"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Perusahaan</span></th>
+              <th scope="col" class="px-gutter-md py-3"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Lokasi</span></th>
+              <th scope="col" class="px-gutter-md py-3"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Jenis</span></th>
+              <th scope="col" class="px-gutter-md py-3"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Batas Lamaran</span></th>
+              <th scope="col" class="px-gutter-md py-3 text-right"><span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Aksi</span></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant">
+            <tr class="hover:bg-light-surface-container-low">
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Analis Data Junior</span></td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Bank Artha Nusantara Tbk</span></td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Jakarta Selatan</span></td>
+              <td class="px-gutter-md py-3.5">
+                <span class="inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Penuh Waktu</span>
+              </td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">26 Feb 2027</span></td>
+              <td class="px-gutter-md py-3.5 text-right">
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <button type="button" class="px-gutter-sm py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">Ubah</button>
+                  <button type="button" class="px-gutter-sm py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-md hover:opacity-90">Hapus</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="hover:bg-light-surface-container-low">
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Software Engineer (Backend)</span></td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Sinar Aplikasi Mandiri</span></td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Jakarta Selatan</span></td>
+              <td class="px-gutter-md py-3.5">
+                <span class="inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Penuh Waktu</span>
+              </td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">02 Apr 2027</span></td>
+              <td class="px-gutter-md py-3.5 text-right">
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <button type="button" class="px-gutter-sm py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">Ubah</button>
+                  <button type="button" class="px-gutter-sm py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-md hover:opacity-90">Hapus</button>
+                </div>
+              </td>
+            </tr>
+            <tr class="hover:bg-light-surface-container-low">
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Magang Desain Produk UI/UX</span></td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">PT Niaga Kreasi Digital</span></td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Bandung (Hibrida)</span></td>
+              <td class="px-gutter-md py-3.5">
+                <span class="inline-flex items-center px-gutter-sm py-1 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">Magang</span>
+              </td>
+              <td class="px-gutter-md py-3.5"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">12 Mar 2027</span></td>
+              <td class="px-gutter-md py-3.5 text-right">
+                <div class="inline-flex items-center gap-gutter-sm">
+                  <button type="button" class="px-gutter-sm py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-surface-container-low">Ubah</button>
+                  <button type="button" class="px-gutter-sm py-1.5 rounded bg-light-error-container text-light-on-error-container font-label text-label-md hover:opacity-90">Hapus</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Formulir Tambah / Ubah Lowongan -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">Formulir Tambah / Ubah Lowongan</h2>
+        <form class="grid grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Posisi</span>
+            <input type="text" placeholder="Contoh: Analis Data Junior" class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Perusahaan</span>
+            <input type="text" placeholder="Contoh: PT Bank Artha Nusantara Tbk" class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Lokasi</span>
+            <input type="text" placeholder="Contoh: Jakarta Selatan" class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Jenis Pekerjaan</span>
+            <select class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Penuh Waktu</option>
+              <option>Magang</option>
+              <option>Paruh Waktu</option>
+              <option>Kontrak</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Batas Lamaran</span>
+            <input type="date" class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Tautan Lamar Luar</span>
+            <input type="url" placeholder="https://karir.perusahaan.co.id" class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="col-span-2 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Deskripsi &amp; Kualifikasi</span>
+            <textarea rows="3" placeholder="Tuliskan ringkasan deskripsi pekerjaan dan kualifikasi..." class="rounded border border-light-outline-variant px-gutter-md py-2.5 text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+          <div class="col-span-2 flex items-center justify-end gap-gutter-sm pt-gutter-sm">
+            <button type="reset" class="px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low">Batal</button>
+            <button type="submit" class="px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container">Simpan Lowongan</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>
