@@ -17,7 +17,7 @@
         </nav>
 
         <div class="hidden lg:flex items-center">
-            <a href="#" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-150">
+            <a href="{{ route('admin.login') }}" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-surface-container-low transition-colors duration-150">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
                 <span class="text-label-lg">Login Admin</span>
             </a>
@@ -34,7 +34,7 @@
             <a href="{{ route('home') }}" class="py-3 text-label-lg {{ request()->routeIs('home') ? 'text-light-primary font-semibold' : 'text-light-on-surface-variant' }}">Beranda</a>
             <a href="{{ route('jobs.index') }}" class="py-3 text-label-lg {{ request()->routeIs('jobs.*') ? 'text-light-primary font-semibold' : 'text-light-on-surface-variant' }} border-t border-light-outline-variant">Lowongan</a>
             <a href="{{ route('alumni.index') }}" class="py-3 text-label-lg {{ request()->routeIs('alumni.*') ? 'text-light-primary font-semibold' : 'text-light-on-surface-variant' }} border-t border-light-outline-variant">Direktori Alumni</a>
-            <a href="#" class="mt-2 inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary">
+            <a href="{{ route('admin.login') }}" class="mt-2 inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary">
                 <span class="material-symbols-outlined text-[20px]" aria-hidden="true">admin_panel_settings</span>
                 <span class="text-label-lg">Login Admin</span>
             </a>

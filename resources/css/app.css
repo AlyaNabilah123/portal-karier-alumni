@@ -27,6 +27,10 @@
     --color-light-surface-container: #ECEEF0;
     --color-light-on-surface: #191C1E;
     --color-light-on-surface-variant: #44474F;
+    --color-light-error: #BA1A1A;
+    --color-light-on-error: #FFFFFF;
+    --color-light-error-container: #FFDAD6;
+    --color-light-on-error-container: #93000A;
     --color-light-outline: #747780;
     --color-light-outline-variant: #C4C6D0;
 
