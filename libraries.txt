@@ -1,0 +1,23 @@
+PUSTAKA YANG DIPAKAI
+
+PHP (composer.json)
+- php ^8.3
+- laravel/framework v13.49.0
+- laravel/tinker v3.2.0
+- fakerphp/faker v1.24.1 (pengembangan)
+- laravel/pail v1.3.0 (pengembangan)
+- laravel/pao v1.1.7 (pengembangan)
+- laravel/pint v1.33.0 (pengembangan)
+- mockery/mockery 1.6.15 (pengembangan)
+- nunomaduro/collision v8.10.0 (pengembangan)
+- phpunit/phpunit 12.5.50 (pengembangan)
+
+JavaScript (package.json)
+- alpinejs 3.17.6
+- install 0.13.0
+- npm 12.2.3
+- @tailwindcss/vite 4.3.5
+- concurrently 10.1.0
+- laravel-vite-plugin 3.2.2
+- tailwindcss 4.3.5
+- vite 8.4.6
